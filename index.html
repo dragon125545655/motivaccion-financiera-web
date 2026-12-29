@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Motivación Financiera · Calculadoras Gratis & Predeclaración | Manaki x Sertracon SAS</title>
+  <meta name="description" content="Calculadoras financieras gratis para Colombia y Latinoamérica: interés compuesto, deudas, créditos, auto nuevo vs usado, vivienda y predeclaración de renta gratuita con Sertracon SAS." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" data-view-link="inicio" aria-label="Motivación Financiera - Manaki">
+        <img src="assets/logo-manaki.png" alt="Logo Manaki" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name">Motivación Financiera</span>
+          <span class="brand-sub">@motivaccionfinanciera</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="#inicio" class="nav-link active" data-view-link="inicio">Inicio</a>
+        <a href="#predeclaracion" class="nav-link nav-highlight" data-view-link="predeclaracion">Predeclaración Gratis</a>
+        <a href="#calculadoras" class="nav-link" data-view-link="calculadoras">Calculadoras (8)</a>
+        <a href="#sertracon" class="nav-link" data-view-link="sertracon">Sertracon SAS</a>
+        <a href="#videos" class="nav-link" data-view-link="videos">Videos</a>
+      </nav>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="app-views">
+    <!-- VISTA 1: INICIO (Limpia, dinámica, sin saturar) -->
+    <section id="view-inicio" class="app-view active">
+      <div class="hero">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <div class="badge-pill">
+              <span class="dot"></span> 100% Gratis · Finanzas con los pies en la tierra
+            </div>
+            <h1>Haz cuentas claras con tu plata y <span class="text-gold">toma mejores decisiones</span></h1>
+            <p class="hero-desc">
+              Elige la herramienta que necesitas hoy: simula tus finanzas con las 8 calculadoras de nuestro canal o haz tu <strong>Predeclaración de Renta Gratis</strong> con el respaldo contable de <strong>Sertracon SAS</strong> en Montería y toda Colombia.
+            </p>
+            <div class="hero-actions">
+              <button type="button" class="btn btn-gold btn-lg" onclick="switchView('predeclaracion')">
+                🧾 Hacer Predeclaración Gratis
+              </button>
+              <button type="button" class="btn btn-white btn-lg" onclick="switchView('calculadoras')">
+                🧮 Abrir Calculadoras (8)
+              </button>
+            </div>
+            <div class="hero-stats">
+              <div class="stat-item">
+                <strong>8 Herramientas</strong>
+                <span>Finanzas, Crédito y Pymes</span>
+              </div>
+              <div class="stat-item">
+                <strong>Predeclaración $0</strong>
+                <span>Diagnóstico UVT en 2 min</span>
+              </div>
+              <div class="stat-item">
+                <strong>Sertracon SAS</strong>
+                <span>Aliado Contable en Montería</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-card">
+              <img src="assets/personaje-mf.png" alt="Personaje Motivación Financiera" class="hero-character" />
+              <div class="floating-card fc-top" onclick="switchView('calculadoras', 'interes')" style="cursor:pointer;">
+                <span class="fc-icon">📈</span>
+                <div>
+                  <small>Interés Compuesto</small>
+                  <strong>Tus primeros $20M →</strong>
+                </div>
+              </div>
+              <div class="floating-card fc-bottom" onclick="switchView('predeclaracion')" style="cursor:pointer;">
+                <span class="fc-icon">✅</span>
+                <div>
+                  <small>Predeclaración Gratis</small>
+                  <strong>¿Debes declarar renta? →</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Accesos rápidos dinámicos (en lugar de mostrar todo el contenido de golpe) -->
+      <div class="container quick-hub">
+        <div class="hub-grid">
+          <button type="button" class="hub-card" onclick="switchView('predeclaracion')">
+            <span class="hub-icon">🧾</span>
+            <h3>Predeclaración Gratis</h3>
+            <p>Descubre en 4 pasos si cumples topes de la DIAN y recibe asesoría.</p>
+            <span class="hub-cta">Iniciar ahora →</span>
+          </button>
+
+          <button type="button" class="hub-card" onclick="switchView('calculadoras')">
+            <span class="hub-icon">🧮</span>
+            <h3>8 Calculadoras Financieras</h3>
+            <p>Deudas, créditos, auto nuevo vs usado, vivienda, pymes y nómina.</p>
+            <span class="hub-cta">Explorar herramientas →</span>
+          </button>
+
+          <button type="button" class="hub-card" onclick="switchView('sertracon')">
+            <span class="hub-icon">🏢</span>
+            <h3>Contabilidad Sertracon SAS</h3>
+            <p>Declaración de renta y contabilidad para pymes en Montería y Colombia.</p>
+            <span class="hub-cta">Contactar a Sertracon →</span>
+          </button>
+
+          <button type="button" class="hub-card" onclick="switchView('videos')">
+            <span class="hub-icon">📺</span>
+            <h3>Videos del Canal</h3>
+            <p>Aprende paso a paso con el contenido de @motivaccionfinanciera.</p>
+            <span class="hub-cta">Ver videos →</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISTA 2: PREDECLARACIÓN GRATIS -->
+    <section id="view-predeclaracion" class="app-view section section-predecl">
+      <div class="container">
+        <div class="section-header center">
+          <span class="eyebrow">Herramienta Estrella · 100% Gratuita</span>
+          <h2>Predeclaración de Renta Gratis (Colombia)</h2>
+          <p>
+            Descubre en menos de 2 minutos si cumples los topes de la DIAN para declarar renta, recibe un diagnóstico orientativo y guarda tu resumen.
+          </p>
+        </div>
+
+        <div class="wizard-card">
+          <div class="wizard-progress">
+            <div class="step-indicator active" data-step="1"><span>1</span> Tus Ingresos</div>
+            <div class="step-indicator" data-step="2"><span>2</span> Alivios</div>
+            <div class="step-indicator" data-step="3"><span>3</span> Tu Reporte</div>
+            <div class="step-indicator" data-step="4"><span>4</span> Resultado</div>
+          </div>
+
+          <form id="predeclaracionForm" novalidate>
+            <!-- Paso 1 -->
+            <div class="wizard-step active" data-step="1">
+              <h3>Paso 1: Tu perfil e ingresos del año</h3>
+              <p class="step-hint">Ingresa valores aproximados en pesos colombianos (COP). Puedes usar números sin puntos.</p>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="pdPerfil">¿Cuál es tu actividad principal?</label>
+                  <select id="pdPerfil" required>
+                    <option value="empleado">Empleado (salario / prestaciones)</option>
+                    <option value="independiente">Independiente / Prestación de servicios</option>
+                    <option value="comerciante">Comerciante / Empresario / Pyme</option>
+                    <option value="pensionado">Pensionado / Rentista de capital</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="pdIngresos">Ingresos brutos anuales (COP)</label>
+                  <input type="number" id="pdIngresos" value="65000000" min="0" step="500000" required />
+                  <small class="help-text">Ej: si ganas $5.500.000/mes, serían ~$66.000.000 al año.</small>
+                </div>
+                <div class="form-group">
+                  <label for="pdPatrimonio">Patrimonio bruto a 31 de dic (COP)</label>
+                  <input type="number" id="pdPatrimonio" value="120000000" min="0" step="1000000" required />
+                  <small class="help-text">Suma de casa, carro, ahorros, CDTs (sin restar deudas).</small>
+                </div>
+                <div class="form-group">
+                  <label for="pdConsignaciones">Consignaciones o transferencias recibidas al año</label>
+                  <input type="number" id="pdConsignaciones" value="58000000" min="0" step="500000" required />
+                  <small class="help-text">Incluye Nequi, Daviplata y cuentas bancarias.</small>
+                </div>
+                <div class="form-group">
+                  <label for="pdCompras">Compras y consumos con tarjeta / factura electrónica</label>
+                  <input type="number" id="pdCompras" value="32000000" min="0" step="500000" required />
+                </div>
+              </div>
+              <div class="wizard-actions right">
+                <button type="button" class="btn btn-primary" onclick="nextPredeclStep(2)">Siguiente: Alivios Tributarios →</button>
+              </div>
+            </div>
+
+            <!-- Paso 2 -->
+            <div class="wizard-step" data-step="2">
+              <h3>Paso 2: Deducciones y alivios que podrían bajar tu impuesto</h3>
+              <p class="step-hint">Marca o ingresa lo que aplique en tu caso para afinar la predeclaración.</p>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="pdDependientes">¿Tienes dependientes económicos? (hijos, padres, cónyuge)</label>
+                  <select id="pdDependientes">
+                    <option value="0">No tengo dependientes</option>
+                    <option value="1">Sí, 1 dependiente</option>
+                    <option value="2">Sí, 2 o más dependientes</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="pdPrepagada">¿Pagas medicina prepagada o póliza de salud? (anual)</label>
+                  <input type="number" id="pdPrepagada" value="0" min="0" step="100000" />
+                </div>
+                <div class="form-group">
+                  <label for="pdVivienda">Intereses pagados por crédito hipotecario (anual)</label>
+                  <input type="number" id="pdVivienda" value="0" min="0" step="500000" />
+                </div>
+                <div class="form-group">
+                  <label for="pdRetenciones">Retenciones en la fuente que ya te practicaron (anual)</label>
+                  <input type="number" id="pdRetenciones" value="0" min="0" step="100000" />
+                </div>
+              </div>
+              <div class="wizard-actions between">
+                <button type="button" class="btn btn-outline" onclick="nextPredeclStep(1)">← Volver</button>
+                <button type="button" class="btn btn-primary" onclick="nextPredeclStep(3)">Ver mi Predeclaración →</button>
+              </div>
+            </div>
+
+            <!-- Paso 3 (Captura de Lead) -->
+            <div class="wizard-step" data-step="3">
+              <h3>Paso 3: ¿A dónde te enviamos tu Predeclaración Gratis?</h3>
+              <p class="step-hint">Desbloquea tu diagnóstico completo al instante y guarda tus datos por si deseas asesoría con <strong>Sertracon SAS</strong>.</p>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="pdNombre">Nombre completo *</label>
+                  <input type="text" id="pdNombre" placeholder="Ej: Carlos Martínez" required />
+                </div>
+                <div class="form-group">
+                  <label for="pdWhatsapp">WhatsApp *</label>
+                  <input type="tel" id="pdWhatsapp" placeholder="Ej: 315 050 4284" required />
+                </div>
+                <div class="form-group">
+                  <label for="pdEmail">Correo electrónico *</label>
+                  <input type="email" id="pdEmail" placeholder="tu@correo.com" required />
+                </div>
+                <div class="form-group">
+                  <label for="pdCiudad">Ciudad / Municipio *</label>
+                  <input type="text" id="pdCiudad" value="Montería, Córdoba" required />
+                </div>
+                <div class="form-group full-width">
+                  <label for="pdInteres">¿En qué servicio te gustaría recibir orientación adicional?</label>
+                  <select id="pdInteres">
+                    <option value="Declaración de Renta Persona Natural">Declaración de Renta Persona Natural</option>
+                    <option value="Contabilidad para Empresa / Pyme">Contabilidad para Empresa / Pyme</option>
+                    <option value="Planeación Tributaria y Ahorro de Impuestos">Planeación Tributaria y Ahorro de Impuestos</option>
+                    <option value="Solo quiero mi diagnóstico gratuito por ahora">Solo quiero mi diagnóstico gratuito por ahora</option>
+                  </select>
+                </div>
+              </div>
+
+              <label class="checkbox-legal">
+                <input type="checkbox" id="pdAceptaDatos" required />
+                <span>
+                  Autorizo de manera previa, expresa e informada el tratamiento de mis datos personales conforme a la <strong>Ley 1581 de 2012</strong>, para recibir mi diagnóstico financiero y ser contactado con ofertas de servicios contables y tributarios por <strong>Motivación Financiera (Manaki)</strong> y su aliado estratégico <strong>Sertracon SAS</strong>.
+                </span>
+              </label>
+
+              <div class="wizard-actions between">
+                <button type="button" class="btn btn-outline" onclick="nextPredeclStep(2)">← Volver</button>
+                <button type="submit" class="btn btn-gold btn-lg">Calcular y Ver Resultado Gratis ✨</button>
+              </div>
+            </div>
+
+            <!-- Paso 4 (Resultado) -->
+            <div class="wizard-step" data-step="4" id="pdResultadoContainer"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISTA 3: CALCULADORAS FINANCIERAS -->
+    <section id="view-calculadoras" class="app-view section">
+      <div class="container">
+        <div class="section-header center">
+          <span class="eyebrow">Herramientas Interactivas</span>
+          <h2>8 Calculadoras de Análisis Financiero</h2>
+          <p>Filtra por categoría y selecciona la herramienta que necesitas calcular hoy.</p>
+        </div>
+
+        <!-- Filtro de categoría -->
+        <div class="category-filters" id="calcCategoryFilters">
+          <button class="cat-pill active" data-cat="all">Todas (8)</button>
+          <button class="cat-pill" data-cat="personal">Finanzas Personales</button>
+          <button class="cat-pill" data-cat="credito">Créditos y Decisiones</button>
+          <button class="cat-pill" data-cat="pymes">Pymes y Negocios</button>
+        </div>
+
+        <!-- Selector de calculadoras -->
+        <div class="calc-tabs" id="calcTabs">
+          <button class="calc-tab active" data-calc="interes" data-cat="personal">📈 Interés Compuesto</button>
+          <button class="calc-tab" data-calc="deudas" data-cat="personal">❄️ Bola de Nieve vs Avalancha</button>
+          <button class="calc-tab" data-calc="presupuesto" data-cat="personal">💰 Regla 50/30/20</button>
+          <button class="calc-tab" data-calc="credito" data-cat="credito">🏦 Crédito + Abonos</button>
+          <button class="calc-tab" data-calc="auto" data-cat="credito">🚗 Auto Nuevo vs Usado</button>
+          <button class="calc-tab" data-calc="vivienda" data-cat="credito">🏠 Comprar vs Arrendar</button>
+          <button class="calc-tab" data-calc="equilibrio" data-cat="pymes">⚖️ Punto de Equilibrio</button>
+          <button class="calc-tab" data-calc="empleado" data-cat="pymes">👷 Costo Empleado (CO)</button>
+        </div>
+
+        <!-- Contenedor activo de la calculadora -->
+        <div class="calc-workspace" id="calcWorkspace"></div>
+      </div>
+    </section>
+
+    <!-- VISTA 4: SERTRACON SAS -->
+    <section id="view-sertracon" class="app-view section section-dark">
+      <div class="container sotraecor-grid">
+        <div>
+          <span class="eyebrow gold">Alianza Estratégica en Montería y Colombia</span>
+          <h2>Lleva tus finanzas del Excel a una contabilidad impecable con <span class="text-gold">Sertracon SAS</span></h2>
+          <p class="dark-desc">
+            En <strong>Motivación Financiera</strong> te damos la educación y las calculadoras; cuando necesitas un equipo contable real que cuide tu patrimonio y evite sanciones ante la DIAN, trabajamos de la mano con <strong>Sertracon SAS</strong> desde Montería, Córdoba para todo el país.
+          </p>
+          <ul class="service-list">
+            <li><strong>Declaración de Renta Personas Naturales:</strong> Optimización legal con deducciones y planeación previa.</li>
+            <li><strong>Contabilidad para Pymes y Emprendedores:</strong> Facturación electrónica, nómina, IVA, retención y estados financieros.</li>
+            <li><strong>Asesoría Tributaria y Revisoría:</strong> Diagnóstico preventivo para que pagues lo justo.</li>
+          </ul>
+
+          <div class="contact-phones-box">
+            <h4>📞 Líneas directas de atención Sertracon SAS:</h4>
+            <div class="phone-buttons">
+              <a href="https://wa.me/573150504284?text=Hola%20Sertracon%20SAS,%20vengo%20de%20Motivaci%C3%B3n%20Financiera%20y%20quiero%20informaci%C3%B3n%20sobre%20servicios%20contables." target="_blank" rel="noopener" class="btn btn-gold">
+                💬 WhatsApp: 315 050 4284
+              </a>
+              <a href="https://wa.me/573045664570?text=Hola%20Sertracon%20SAS,%20vengo%20de%20Motivaci%C3%B3n%20Financiera%20y%20quiero%20informaci%C3%B3n%20sobre%20servicios%20contables." target="_blank" rel="noopener" class="btn btn-white">
+                📱 WhatsApp / Tel: 304 566 4570
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="lead-box-card">
+          <h3>Solicita una asesoría contable</h3>
+          <p>Déjanos tus datos y un asesor de <strong>Sertracon SAS</strong> te contactará.</p>
+          <form id="contactoSotraecorForm">
+            <div class="form-group">
+              <label for="csNombre">Nombre completo *</label>
+              <input type="text" id="csNombre" required placeholder="Tu nombre" />
+            </div>
+            <div class="form-group">
+              <label for="csWhatsapp">WhatsApp *</label>
+              <input type="tel" id="csWhatsapp" required placeholder="315 050 4284" />
+            </div>
+            <div class="form-group">
+              <label for="csServicio">Servicio de interés</label>
+              <select id="csServicio">
+                <option value="Declaración de Renta">Declaración de Renta</option>
+                <option value="Contabilidad Mensual Pyme">Contabilidad Mensual Pyme</option>
+                <option value="Constitución de Empresa">Constitución de Empresa</option>
+                <option value="Otro servicio contable">Otro servicio contable</option>
+              </select>
+            </div>
+            <label class="checkbox-legal small">
+              <input type="checkbox" id="csAcepta" required />
+              <span>Acepto la política de tratamiento de datos (Ley 1581 de 2012) para ser contactado por Motivación Financiera y Sertracon SAS.</span>
+            </label>
+            <button type="submit" class="btn btn-gold full-width">Enviar solicitud a Sertracon SAS</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISTA 5: VIDEOS DEL CANAL -->
+    <section id="view-videos" class="app-view section">
+      <div class="container">
+        <div class="section-header center">
+          <span class="eyebrow">YouTube · @motivaccionfinanciera</span>
+          <h2>Aprende a usar cada herramienta con nuestros videos</h2>
+          <p>Finanzas personales, psicología del dinero y cuentas reales explicadas sin relleno.</p>
+        </div>
+        <div class="videos-grid">
+          <a href="https://www.youtube.com/watch?v=VQLGS1HUczQ" target="_blank" rel="noopener" class="video-card">
+            <div class="video-thumb">
+              <span class="play-badge">▶ Ver en YouTube</span>
+              <span class="video-tag">Inversión</span>
+            </div>
+            <div class="video-body">
+              <h3>Cómo invertir desde cero sin perder tu plata</h3>
+              <p>Usa la calculadora de Interés Compuesto para simular tu propio plan.</p>
+            </div>
+          </a>
+          <a href="https://www.youtube.com/watch?v=U0IpgzwWZ2E" target="_blank" rel="noopener" class="video-card">
+            <div class="video-thumb thumb-2">
+              <span class="play-badge">▶ Ver en YouTube</span>
+              <span class="video-tag">Ahorro</span>
+            </div>
+            <div class="video-body">
+              <h3>El método simple para ahorrar sin sufrir cada mes</h3>
+              <p>Aplícalo hoy con nuestra calculadora de Presupuesto 50/30/20.</p>
+            </div>
+          </a>
+          <a href="https://www.youtube.com/watch?v=UtFPMvWhClI" target="_blank" rel="noopener" class="video-card">
+            <div class="video-thumb thumb-3">
+              <span class="play-badge">▶ Ver en YouTube</span>
+              <span class="video-tag">Colombia</span>
+            </div>
+            <div class="video-body">
+              <h3>¿Eres clase media en Colombia? Haz esta cuenta</h3>
+              <p>Cifras reales para entender dónde estás parado financieramente.</p>
+            </div>
+          </a>
+        </div>
+        <div class="center mt-24">
+          <a href="https://www.youtube.com/@motivaccionfinanciera" target="_blank" rel="noopener" class="btn btn-outline">
+            📺 Ir al canal @motivaccionfinanciera
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Botón flotante rápido de WhatsApp Sertracon SAS -->
+  <a href="https://wa.me/573150504284?text=Hola%20Sertracon%20SAS,%20vengo%20de%20Motivaci%C3%B3n%20Financiera%20y%20necesito%20asesor%C3%ADa%20contable." target="_blank" rel="noopener" class="whatsapp-float" title="Chatear con Sertracon SAS (315 050 4284)">
+    💬 Asesoría Sertracon SAS
+  </a>
+
+  <!-- Footer con Avisos Legales -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo-manaki.png" alt="Logo Manaki" class="footer-logo" />
+        <p><strong>Motivación Financiera (Manaki)</strong> · Educación financiera práctica para Colombia y Latinoamérica.</p>
+        <p style="margin-top:6px;color:#cbd5e1;font-size:0.86rem;">
+          <strong>Sertracon SAS (Montería, Córdoba):</strong> 📞 315 050 4284 · 304 566 4570
+        </p>
+      </div>
+      <div class="footer-links">
+        <h4>Navegación</h4>
+        <a href="#inicio" data-view-link="inicio">Inicio</a>
+        <a href="#predeclaracion" data-view-link="predeclaracion">Predeclaración Gratis</a>
+        <a href="#calculadoras" data-view-link="calculadoras">Calculadoras</a>
+        <a href="#sertracon" data-view-link="sertracon">Sertracon SAS</a>
+        <a href="https://www.youtube.com/@motivaccionfinanciera" target="_blank" rel="noopener">YouTube</a>
+      </div>
+    </div>
+    <div class="footer-legal-bar">
+      <div class="container">
+        <p class="legal-note">
+          <strong>Avisos Legales:</strong> Las calculadoras financieras y la herramienta de predeclaración tienen fines estrictamente educativos e informativos; no constituyen asesoría contable o tributaria vinculante ni reemplazan la revisión oficial de un Contador Público titulado de <strong>Sertracon SAS</strong> antes de presentar declaraciones ante la DIAN.
+        </p>
+        <p class="legal-note">
+          <strong>Tratamiento de Datos Personales (Ley 1581 de 2012):</strong> Los datos suministrados voluntariamente en los formularios serán tratados de forma confidencial por <strong>Motivación Financiera (Manaki)</strong> y su aliado estratégico <strong>Sertracon SAS</strong> exclusivamente para enviar el diagnóstico solicitado y ofrecer asesoría contable, tributaria o financiera. Puedes solicitar la actualización o supresión de tus datos en cualquier momento escribiendo al WhatsApp 315 050 4284.
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        © <span id="yearNow">2026</span> Motivación Financiera · En alianza con Sertracon SAS (Montería, Córdoba).
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Base de Datos de Leads -->
+  <div class="modal-overlay" id="leadsModal" aria-hidden="true">
+    <div class="modal-content">
+      <div class="modal-header">
+        <div>
+          <h3>📊 Base de Datos de Leads Capturados</h3>
+          <p>Registros guardados localmente en este navegador (y enviados a tu Google Sheet si configuras el webhook).</p>
+        </div>
+        <button type="button" class="modal-close" id="closeLeadsModalBtn">✕</button>
+      </div>
+      <div class="modal-toolbar">
+        <button type="button" class="btn btn-primary" id="exportCsvBtn">⬇️ Descargar Excel / CSV</button>
+        <button type="button" class="btn btn-outline" id="clearLeadsBtn">🗑️ Limpiar registros de prueba</button>
+      </div>
+      <div class="table-wrap">
+        <table class="leads-table" id="leadsTable">
+          <thead>
+            <tr>
+              <th>Fecha</th>
+              <th>Nombre</th>
+              <th>WhatsApp</th>
+              <th>Correo</th>
+              <th>Ciudad</th>
+              <th>Origen / Interés</th>
+              <th>¿Supera Topes?</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast"></div>
+
+  <script src="calculators.js"></script>
+  <script src="predeclaracion.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
