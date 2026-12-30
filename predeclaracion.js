@@ -1,7 +1,7 @@
 // Configuración gratuita de base de datos:
 // 1. Pega aquí la URL de tu Google Apps Script (Web App) para guardar cada lead directo en Google Sheets.
 // 2. Mientras tanto (o si está vacío), todo se guarda en localStorage y puedes descargarlo en CSV/Excel.
-const GOOGLE_SHEETS_WEBHOOK_URL = 'https://script.google.com/macros/s/https://script.google.com/macros/s/AKfycbxnEncGcD27now5zwFd4krGvPNxb-75kLEG7dvxUc0wPDG6JZisJOonTlBuED7VCjyBWQ/exec';
+const GOOGLE_SHEETS_WEBHOOK_URL = '';
 const SERTRACON_WHATSAPP = '573150504284'; // WhatsApp principal Sertracon SAS (315 050 4284)
 const SERTRACON_WHATSAPP_ALT = '573045664570'; // Línea alternativa Sertracon SAS (304 566 4570)
 

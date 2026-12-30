@@ -13,7 +13,7 @@ function switchView(viewName, calcKey) {
     document.getElementById('leadsModal')?.classList.add('open');
     return;
   }
-  const valid = ['inicio', 'predeclaracion', 'calculadoras', 'sertracon', 'videos'];
+  const valid = ['inicio', 'predeclaracion', 'calculadoras', 'curso', 'sertracon', 'videos'];
   const targetView = valid.includes(viewName) ? viewName : 'inicio';
 
   document.querySelectorAll('.app-view').forEach(v => {

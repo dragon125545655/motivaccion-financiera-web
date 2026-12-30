@@ -49,10 +49,13 @@ const CALCULATORS = {
   interes: {
     render() {
       return `
+        <div class="calc-head-banner">
+          <h3>📈 Calculadora de Interés Compuesto</h3>
+          <p>Simula el crecimiento de tus ahorros o inversiones (CDT, cuentas remuneradas, ETFs) y descubre cómo llegar a tus primeros $20 millones.</p>
+          <a href="https://www.youtube.com/watch?v=VQLGS1HUczQ" target="_blank" rel="noopener" class="calc-yt-link">▶ Ver explicación en YouTube (@motivaccionfinanciera)</a>
+        </div>
         <div class="calc-layout">
           <div class="calc-inputs">
-            <h3>📈 Calculadora de Interés Compuesto</h3>
-            <p class="step-hint">Simula el crecimiento de tus ahorros o inversiones (CDT, cuentas remuneradas, ETFs).</p>
             <div class="form-group">
               <label for="icInicial">Capital inicial (COP)</label>
               <input type="number" id="icInicial" value="2000000" step="500000" oninput="CALCULATORS.interes.update()" />
@@ -108,10 +111,13 @@ const CALCULATORS = {
   deudas: {
     render() {
       return `
+        <div class="calc-head-banner">
+          <h3>❄️ Bola de Nieve vs. 🏔️ Avalancha</h3>
+          <p>Agrega tus deudas y un abono extra mensual para ver qué método te libera más rápido y te ahorra más intereses.</p>
+          <a href="https://www.youtube.com/@motivaccionfinanciera" target="_blank" rel="noopener" class="calc-yt-link">▶ Ver explicación en YouTube (@motivaccionfinanciera)</a>
+        </div>
         <div class="calc-layout">
           <div class="calc-inputs">
-            <h3>❄️ Bola de Nieve vs. 🏔️ Avalancha</h3>
-            <p class="step-hint">Agrega tus deudas y un abono extra mensual para ver qué método te libera más rápido y te ahorra más intereses.</p>
             <div id="debtList"></div>
             <button type="button" class="btn btn-outline" onclick="addDebtRow()">+ Agregar otra deuda</button>
             <div class="form-group">
@@ -155,10 +161,13 @@ const CALCULATORS = {
   credito: {
     render() {
       return `
+        <div class="calc-head-banner">
+          <h3>🏦 Simulador de Crédito + Abonos Inteligentes</h3>
+          <p>Descubre cuánto pagas realmente en intereses y cuántos meses te ahorras haciendo abonos extra a capital.</p>
+          <a href="https://www.youtube.com/@motivaccionfinanciera" target="_blank" rel="noopener" class="calc-yt-link">▶ Ver explicación en YouTube (@motivaccionfinanciera)</a>
+        </div>
         <div class="calc-layout">
           <div class="calc-inputs">
-            <h3>🏦 Simulador de Crédito + Abonos Inteligentes</h3>
-            <p class="step-hint">Descubre cuánto pagas de intereses y cuántos meses te ahorras abonando a capital.</p>
             <div class="form-group">
               <label for="crMonto">Monto del crédito (COP)</label>
               <input type="number" id="crMonto" value="30000000" step="1000000" oninput="CALCULATORS.credito.update()" />
@@ -220,10 +229,13 @@ const CALCULATORS = {
   auto: {
     render() {
       return `
+        <div class="calc-head-banner">
+          <h3>🚗 Auto Nuevo vs. Auto Usado (5 años en Colombia)</h3>
+          <p>Compara el costo real a 5 años incluyendo depreciación, seguro todo riesgo, impuestos e intereses del crédito.</p>
+          <a href="https://www.youtube.com/@motivaccionfinanciera" target="_blank" rel="noopener" class="calc-yt-link">▶ Ver explicación en YouTube (@motivaccionfinanciera)</a>
+        </div>
         <div class="calc-layout">
           <div class="calc-inputs">
-            <h3>🚗 Auto Nuevo vs. Auto Usado (5 años en Colombia)</h3>
-            <p class="step-hint">Compara el costo real a 5 años incluyendo depreciación, seguro e intereses.</p>
             <div class="form-group">
               <label for="auNuevo">Precio carro nuevo (COP)</label>
               <input type="number" id="auNuevo" value="85000000" step="1000000" oninput="CALCULATORS.auto.update()" />
@@ -288,10 +300,13 @@ const CALCULATORS = {
   vivienda: {
     render() {
       return `
+        <div class="calc-head-banner">
+          <h3>🏠 ¿Comprar Vivienda o Arrendar?</h3>
+          <p>Compara la cuota hipotecaria y gastos de propietario frente a vivir en arriendo invirtiendo la diferencia.</p>
+          <a href="https://www.youtube.com/@motivaccionfinanciera" target="_blank" rel="noopener" class="calc-yt-link">▶ Ver explicación en YouTube (@motivaccionfinanciera)</a>
+        </div>
         <div class="calc-layout">
           <div class="calc-inputs">
-            <h3>🏠 ¿Comprar Vivienda o Arrendar?</h3>
-            <p class="step-hint">Compara la cuota hipotecaria + gastos de propietario frente al arriendo invirtiendo la diferencia.</p>
             <div class="form-group">
               <label for="vivPrecio">Valor de la vivienda (COP)</label>
               <input type="number" id="vivPrecio" value="280000000" step="5000000" oninput="CALCULATORS.vivienda.update()" />
@@ -355,10 +370,13 @@ const CALCULATORS = {
   presupuesto: {
     render() {
       return `
+        <div class="calc-head-banner">
+          <h3>💰 Presupuesto 50 / 30 / 20 + Fondo de Emergencia</h3>
+          <p>Distribuye tu ingreso mensual neto de forma equilibrada y calcula tu colchón financiero de tranquilidad.</p>
+          <a href="https://www.youtube.com/watch?v=U0IpgzwWZ2E" target="_blank" rel="noopener" class="calc-yt-link">▶ Ver explicación en YouTube (@motivaccionfinanciera)</a>
+        </div>
         <div class="calc-layout">
           <div class="calc-inputs">
-            <h3>💰 Presupuesto 50 / 30 / 20 + Fondo de Emergencia</h3>
-            <p class="step-hint">Distribuye tu ingreso mensual neto y calcula tu colchón de tranquilidad.</p>
             <div class="form-group">
               <label for="prIngreso">Ingreso mensual neto recibido (COP)</label>
               <input type="number" id="prIngreso" value="3500000" step="100000" oninput="CALCULATORS.presupuesto.update()" />
@@ -405,10 +423,13 @@ const CALCULATORS = {
   equilibrio: {
     render() {
       return `
+        <div class="calc-head-banner">
+          <h3>⚖️ Punto de Equilibrio y Margen (Pymes)</h3>
+          <p>Ideal para emprendedores: calcula cuántas unidades y cuánto dinero debes vender al mes para no perder plata.</p>
+          <a href="https://www.youtube.com/@motivaccionfinanciera" target="_blank" rel="noopener" class="calc-yt-link">▶ Ver explicación en YouTube (@motivaccionfinanciera)</a>
+        </div>
         <div class="calc-layout">
           <div class="calc-inputs">
-            <h3>⚖️ Punto de Equilibrio y Margen (Pymes)</h3>
-            <p class="step-hint">Ideal para emprendedores: ¿cuánto debes vender al mes para no perder dinero?</p>
             <div class="form-group">
               <label for="eqFijos">Costos fijos mensuales (arriendo, servicios, nómina)</label>
               <input type="number" id="eqFijos" value="4500000" step="250000" oninput="CALCULATORS.equilibrio.update()" />
@@ -452,10 +473,13 @@ const CALCULATORS = {
   empleado: {
     render() {
       return `
+        <div class="calc-head-banner">
+          <h3>👷 Costo Real de un Empleado en Colombia</h3>
+          <p>Calcula cuánto le cuesta realmente a tu empresa contratar a una persona con todas las prestaciones de ley.</p>
+          <a href="https://www.youtube.com/@motivaccionfinanciera" target="_blank" rel="noopener" class="calc-yt-link">▶ Ver explicación en YouTube (@motivaccionfinanciera)</a>
+        </div>
         <div class="calc-layout">
           <div class="calc-inputs">
-            <h3>👷 Costo Real de un Empleado en Colombia</h3>
-            <p class="step-hint">Calcula cuánto le cuesta realmente a tu empresa contratar a alguien con prestaciones de ley.</p>
             <div class="form-group">
               <label for="emSalario">Salario base mensual (COP)</label>
               <input type="number" id="emSalario" value="1750000" step="50000" oninput="CALCULATORS.empleado.update()" />
