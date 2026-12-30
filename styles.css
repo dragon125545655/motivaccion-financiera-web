@@ -118,7 +118,7 @@ h1, h2, h3, h4, .brand-name {
 }
 .badge-pill .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--emerald); }
 .hero h1 { font-size: clamp(2rem, 3.6vw, 2.95rem); line-height: 1.12; font-weight: 900; margin-bottom: 18px; }
-.hero-desc { color: #cbd5e1; font-size: 1.04rem; margin-bottom: 26px; max-width: 580px; }
+.hero-desc { color: #cbd5e1; font-size: 1.04rem; margin-bottom: 26px; max-width: 580px; text-align: justify; text-justify: inter-word; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 30px; }
 .hero-stats {
   display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;
@@ -164,7 +164,7 @@ h1, h2, h3, h4, .brand-name {
 .hub-card:hover .hub-icon { transform: scale(1.15); }
 .hub-icon { font-size: 2rem; display: inline-block; transition: transform 0.25s; }
 .hub-card h3 { font-size: 1.08rem; color: var(--navy); font-weight: 800; }
-.hub-card p { font-size: 0.88rem; color: var(--muted); flex: 1; }
+.hub-card p { font-size: 0.88rem; color: var(--muted); flex: 1; text-align: justify; text-justify: inter-word; }
 .hub-cta { font-size: 0.86rem; font-weight: 800; color: var(--navy-light); margin-top: 6px; }
 
 /* Sections */
@@ -179,7 +179,7 @@ h1, h2, h3, h4, .brand-name {
 }
 .eyebrow.gold { color: var(--gold-bright); background: rgba(245, 183, 66, 0.14); }
 .section-header h2 { font-size: clamp(1.7rem, 3vw, 2.35rem); font-weight: 900; margin-bottom: 10px; color: var(--navy); }
-.section-header p { color: var(--muted); font-size: 1rem; }
+.section-header p { color: var(--muted); font-size: 1rem; text-align: justify; text-justify: inter-word; }
 
 /* Wizard Predeclaración */
 .wizard-card {
@@ -206,7 +206,7 @@ h1, h2, h3, h4, .brand-name {
 .wizard-step.active { display: block; animation: viewSlideIn 0.25s ease; }
 .step-head-center { text-align: center; margin-bottom: 22px; }
 .wizard-step h3 { font-size: 1.3rem; color: var(--navy); margin-bottom: 6px; }
-.step-hint { color: var(--muted); font-size: 0.92rem; }
+.step-hint { color: var(--muted); font-size: 0.92rem; text-align: justify; text-justify: inter-word; }
 
 .form-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
 .form-group { display: flex; flex-direction: column; gap: 6px; }
@@ -282,7 +282,7 @@ h1, h2, h3, h4, .brand-name {
   border-bottom: 1px solid var(--border);
 }
 .calc-head-banner h3 { font-size: 1.45rem; color: var(--navy); font-weight: 800; margin-bottom: 6px; }
-.calc-head-banner p { color: var(--muted); font-size: 0.95rem; max-width: 680px; margin: 0 auto 14px; }
+.calc-head-banner p { color: var(--muted); font-size: 0.95rem; max-width: 680px; margin: 0 auto 14px; text-align: justify; text-justify: inter-word; }
 .calc-yt-link {
   display: inline-flex; align-items: center; gap: 8px;
   background: #fef2f2; color: #b91c1c; border: 1px solid #fecaca;
@@ -327,13 +327,13 @@ h1, h2, h3, h4, .brand-name {
   font-size: 0.76rem; padding: 4px 12px; border-radius: 999px; text-transform: uppercase;
 }
 .course-card h3 { font-size: 1.12rem; color: var(--navy); font-weight: 800; }
-.course-card p { font-size: 0.9rem; color: var(--muted); flex: 1; }
+.course-card p { font-size: 0.9rem; color: var(--muted); flex: 1; text-align: justify; text-justify: inter-word; }
 .course-actions { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; margin-top: 8px; }
 
 /* Sertracon SAS */
 .sotraecor-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 40px; align-items: center; }
 .sotraecor-grid h2 { font-size: clamp(1.6rem, 2.8vw, 2.25rem); margin: 10px 0 16px; line-height: 1.2; }
-.dark-desc { color: #cbd5e1; margin-bottom: 20px; }
+.dark-desc { color: #cbd5e1; margin-bottom: 20px; text-align: justify; text-justify: inter-word; }
 .service-list { list-style: none; display: grid; gap: 12px; color: #e2e8f0; margin-bottom: 24px; }
 .service-list li { padding-left: 24px; position: relative; }
 .service-list li::before { content: "✓"; position: absolute; left: 0; color: var(--gold-bright); font-weight: 800; }
@@ -374,7 +374,7 @@ h1, h2, h3, h4, .brand-name {
 }
 .video-body { padding: 18px; }
 .video-body h3 { font-size: 1.04rem; color: var(--navy); margin-bottom: 6px; }
-.video-body p { font-size: 0.88rem; color: var(--muted); }
+.video-body p { font-size: 0.88rem; color: var(--muted); text-align: justify; text-justify: inter-word; }
 
 /* Floating WhatsApp con logo y número */
 .whatsapp-float {
@@ -402,7 +402,7 @@ h1, h2, h3, h4, .brand-name {
   background: #061019; border-top: 1px solid rgba(255, 255, 255, 0.06);
   padding: 20px 0;
 }
-.footer-legal-bar .legal-note { margin-top: 0; margin-bottom: 8px; font-size: 0.78rem; color: #94a3b8; line-height: 1.5; }
+.footer-legal-bar .legal-note { margin-top: 0; margin-bottom: 8px; font-size: 0.78rem; color: #94a3b8; line-height: 1.5; text-align: justify; text-justify: inter-word; }
 .footer-legal-bar .legal-note:last-child { margin-bottom: 0; }
 .footer-bottom { border-top: 1px solid rgba(255, 255, 255, 0.08); padding: 16px 0; font-size: 0.84rem; text-align: center; }
 
